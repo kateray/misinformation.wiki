@@ -2,7 +2,7 @@ Welcome to the Misinformation Wiki
 
 ### Utilities
 * [[Glossary|Glossary]]
-* [[Polls|Polls]]
+* [[Polls about false beliefs|Polls]]
 
 ### Studies & Papers
 * [[Stanford History Report|Stanford History Report]] - 2015/2016 study of middle, high school, & undergrad's civic online reasoning, in which all students fell far below the researchers' expected baseline.
