@@ -3,6 +3,8 @@ _December 17-20, 2016_
 * Clinton's leaked emails contained code words for pedophilia / Trump voters: 11% sure, 35% probably
 * Obama was born in Kenya / Trump voters: 16% sure, 36% probably
 * Vaccines have been shown to cause autism / Trump voters: 7% sure, 24% probably, Clinton voters: 3% sure, 15% probably
+* Russia tampered with vote tallies in order to get Donald Trump elected President / Trump voters: 2% sure, 7% probably / Clinton voters: 18% sure, 32% probably
+* Russia hacked the email of Democrats in order to increase the chance that Donald Trump would win the Presidential election / Trump voters: 2% sure, 18% probably / Clinton voters: 47% sure, 40% probably
 
 ### Public Policy Polling National Poll ([source](http://www.publicpolicypolling.com/pdf/2015/PPP_Release_National_120916.pdf) / [synopsis](http://www.publicpolicypolling.com/main/2016/12/trump-remains-unpopular-voters-prefer-obama-on-scotus-pick.html))
 _December 9, 2016_
