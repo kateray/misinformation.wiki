@@ -9,7 +9,7 @@
 
 ## Main Features of Russian Propaganda
 
-### High volume and multi-channel
+### 1. High volume and multi-channel
 * propaganda in many many mediums (text/video/audio/imagery) and many platforms (Internet/social media/television/radio)
 * a force of paid Internet trolls who roam chat rooms/forums/comments sections & attack views that run counter to Russian themes
 * RT is well-funded, and has dozens of proxy sites whose affiliation is disguised
@@ -22,7 +22,7 @@
 5. **Number and volume** of sources - Endorsement by a large number of users boosts trust, usually with little attention paid to their credibility. The persuasiveness of a message can depend more on the number of arguments supporting it than on the quality of those arguments.
 6. **Views of others** - Communications from groups to which the recipient belongs are more likely to be perceived as credible. When information volume is low, recipients tend to favor experts, but when information volume is high, recipients tend to favor information from other users
 
-### Rapid, continuous, and repetitive
+### 2. Rapid, continuous, and repetitive
 * since they don't need to wait to check facts, they can be very responsive and be the first to get out their version of an event
 * they repeat and recycle disinformation, even after it has been debunked
 * sometimes their material is picked up by legit news outlets, more frequently just social media
@@ -34,7 +34,7 @@
     * if an individual is already familiar with a claim, they process it less carefully
 2. Able to make the first impression, which is incredibly hard to shake off
 
-### No commitment to objective reality
+### 3. No commitment to objective reality
 * It often contains a significant fraction of the truth
 * But sometimes entire events or information are manufactured, and frequently sources are
 
@@ -45,7 +45,7 @@
 4. Stories or accounts that create emotional arousal in the recipient are much more likely to be passed on, whether they are true or not
 5. Humans are influenced by "peripheral cues", like visual cues or simple claims of expertise. If something looks like a news broadcast it will seem more credible, even if audience knows it is propaganda
 
-### No commitment to consistency
+### 4. No commitment to consistency
 * different media and different channels do not necessarily say the same thing.
 * they are willing to change. if one falsehood is exposed or not well received, they move on to another one
 
