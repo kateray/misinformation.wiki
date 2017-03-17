@@ -6,6 +6,8 @@
 
 **Links:** [Full Paper](http://www.rand.org/pubs/perspectives/PE198.html)
 
+Analysis of Russian government propaganda tactics, arguing that the barrage of information coming at individuals from all directions, at all times, in all forms, is highly effective at influencing their worldview. Because humans are cognitively lazy when evaluating information, simple repetition and basic visual cues - like whether something looks like a news broadcast - matter more than seemingly important factors, like whether information is true or consistent.
+Researchers weren't optimistic about how to oppose this, except by employing the same tactics of repetition to counter-information offering a different story.
 
 ## Main Features of Russian Propaganda
 
