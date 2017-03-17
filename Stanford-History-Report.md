@@ -1,6 +1,8 @@
-  **Title:** EVALUATING INFORMATION: THE CORNERSTONE OF CIVIC ONLINE REASONING
-  **Publication Date:** November 22, 2016
-  **Links:** [Full Report](https://sheg.stanford.edu/upload/V3LessonPlans/Executive%20Summary%2011.21.16.pdf) / [Announcement article](https://ed.stanford.edu/news/stanford-researchers-find-students-have-trouble-judging-credibility-information-online)
+**Title:** EVALUATING INFORMATION: THE CORNERSTONE OF CIVIC ONLINE REASONING
+
+**Publication Date:** November 22, 2016
+
+**Links:** [Full Report](https://sheg.stanford.edu/upload/V3LessonPlans/Executive%20Summary%2011.21.16.pdf) / [Announcement article](https://ed.stanford.edu/news/stanford-researchers-find-students-have-trouble-judging-credibility-information-online)
 
 A study by researchers at the Stanford Graduate School of Education about middle, high school, and college students' [[civic online reasoning|Glossary]].
 
