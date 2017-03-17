@@ -12,7 +12,7 @@ Welcome to the Misinformation Wiki
 ### Articles
 
 ### Reference Materials
-* [[ALA Framework for Information Literacy|ALA Framework]] - American Library Association's framework for teaching information literacy. Main concepts are that authority is contextual, information creation is a process, how research can be strategic.
+* [[ALA Framework for Information Literacy|ALA Framework]] - American Library Association's framework for teaching information literacy. Main concepts are that authority is contextual, information is created for conveying a message, knowledge is an ongoing conversation between information creators and users.
 
 ### Projects & Tools
 * [[OpenSources|OpenSources]] - project by communications professor Melissa Zimdars to list and categorize "fake news" sites.
