@@ -1,0 +1,5 @@
+* **Fake news** - a type of hoax or deliberate spread of misinformation, be it via the traditional news media or via social media, with the intent to mislead in order to gain financially or politically (source: [wikipedia](https://en.wikipedia.org/wiki/Fake_news))
+* **Misinformation** - false or incorrect information, that is spread intentionally or unintentionally (without realizing it is untrue) (wikipedia)
+* **Echo chamber** - individuals are only exposed to information from like-minded individuals (fb study)
+* **Filter bubble** - content is selected by algorithms according to viewers’ previous behaviors (fb study)
+* **Civic online reasoning** - ability to judge the credibility of information (source: stanford study)
