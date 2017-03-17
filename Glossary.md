@@ -1,5 +1,5 @@
-* <a name="fake-news" />**Fake news** - a type of hoax or deliberate spread of misinformation, be it via the traditional news media or via social media, with the intent to mislead in order to gain financially or politically (source: [wikipedia](https://en.wikipedia.org/wiki/Fake_news))
-* <a name="misinformation" />**Misinformation** - false or incorrect information, that is spread intentionally or unintentionally (without realizing it is untrue) (source: [wikipedia](https://en.wikipedia.org/wiki/Misinformation))
+* **Fake news** - a type of hoax or deliberate spread of misinformation, be it via the traditional news media or via social media, with the intent to mislead in order to gain financially or politically (source: [wikipedia](https://en.wikipedia.org/wiki/Fake_news))
+* **Misinformation** - false or incorrect information, that is spread intentionally or unintentionally (without realizing it is untrue) (source: [wikipedia](https://en.wikipedia.org/wiki/Misinformation))
 * **Echo chamber** - individuals are only exposed to information from like-minded individuals (souce: [FB study](http://science.sciencemag.org/content/348/6239/1130.full))
 * **Filter bubble** - content is selected by algorithms according to viewers’ previous behaviors (source: [FB study](http://science.sciencemag.org/content/348/6239/1130.full))
 * **Civic online reasoning** - ability to judge the credibility of information (source: [Stanford History Report](https://sheg.stanford.edu/upload/V3LessonPlans/Executive%20Summary%2011.21.16.pdf))
