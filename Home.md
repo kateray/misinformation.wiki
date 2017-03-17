@@ -9,6 +9,6 @@ Take a look at the glossary.
 
 ### Articles
 
-### Projects
+### Projects & Tools
 * [[OpenSources|OpenSources]] - project by communications professor Melissa Zimdars to list and categorize "fake news" sites.
 * [[TwitterTrails|TwitterTrails]] - tool for algorithmically measuring the trustworthiness of stories shared on Twitter
