@@ -7,10 +7,13 @@
 **Links:** [Paper](http://gking.harvard.edu/files/gking/files/50c.pdf) / [Atlantic Summary](https://www.theatlantic.com/technology/archive/2017/01/trolling-by-distraction/514589)
 
 Very comprehensive paper that digs into the mysterious '50c party' - the supposed army of piecemeal-paid social media posters who engage in online arguments on behalf of the Chinese government, pushing the party line and drawing skepticism about government critics.
+
 Instead, this paper found that the 50c party was mostly government workers, and that they didn't engage in arguments so much as blast the internet with general pro-government rhetoric. This behavior did happen in specific bursts, and particularly right after a riot or other collective action, which implies that it is highly coordinated from the top down.
+
 The researchers conclude that the government's strategy is generally not to interfere with arguments - which could be useful to them as a gauge of public sentiment - but mostly to distract attention away from the arguments and particularly away from collective action, which is the only thing they are really concerned about.
 
 
+Summary:
 * The Chinese government’s censorship strategies are well-known (i.e. the Great Firewall).
 
 * But they also conduct “astroturfing” or “reverse censorship”, posting large numbers of fabricated social media comments. The people hired for this are known as 50c party members, because they are rumored to be paid 50 cents per comment.
