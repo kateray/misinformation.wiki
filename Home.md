@@ -21,7 +21,6 @@ Welcome to the Misinformation Wiki
 ### Projects & Tools
 * [[This is Fake|This is Fake]] - Chrome plugin made by Slate to identify fake news links in your feeds
 * [[OpenSources|OpenSources]] - project by communications professor Melissa Zimdars to list and categorize "fake news" sites.
-* [[Fake News Watch|Fake News Watch]] - 
 * [[TwitterTrails|TwitterTrails]] - tool for algorithmically measuring the trustworthiness of stories shared on Twitter
 * [[Hoaxy|Hoaxy]] - tool to visualize how fake news is spread on Twitter
 * [[Media Cloud|Media Cloud]] - open source platform for studying media ecosystems, by MIT Media Lab
