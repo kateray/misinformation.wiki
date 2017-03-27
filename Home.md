@@ -38,3 +38,4 @@ Welcome to the Misinformation Wiki
 * [[Newsela|Newsela]] - edtech startup that uses news stories to teach reading comprehension to children
 * [[Bellingcat|Bellingcat]] - project by Eliot Higgins that uses open source and social media investigation to look into claims, and creates guides and case studies about how to conduct such investigation
 * [[The Lamp|The Lamp]] - NYC-based nonprofit that works with students and educators to promote media literacy
+* [[Stopfake|Stopfake]] - project to publicly debunk false information about Ukraine
