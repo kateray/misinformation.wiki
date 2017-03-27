@@ -16,5 +16,5 @@ Regardless, her list of tags are interesting:
 * **Hate News** (tag hate): Sources that actively promote racism, misogyny, homophobia, and other forms of discrimination.
 * **Clickbait** (tag clickbait): Sources that provide generally credible content, but use exaggerated, misleading, or questionable headlines, social media descriptions, and/or images.  
 * **Proceed With Caution** (tag unreliable): Sources that may be reliable but whose contents require further verification.
-* ***Political** (tag political): Sources that provide generally verifiable information in support of certain points of view or political orientations.  
-* ***Credible** (tag reliable): Sources that circulate news and information in a manner consistent with traditional and ethical practices in journalism (Remember: even credible sources sometimes rely on clickbait-style headlines or occasionally make mistakes. No news organization is perfect, which is why a healthy news diet consists of multiple sources of information).
+* **Political** (tag political): Sources that provide generally verifiable information in support of certain points of view or political orientations.  
+* **Credible** (tag reliable): Sources that circulate news and information in a manner consistent with traditional and ethical practices in journalism (Remember: even credible sources sometimes rely on clickbait-style headlines or occasionally make mistakes. No news organization is perfect, which is why a healthy news diet consists of multiple sources of information).
