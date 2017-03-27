@@ -1,3 +1,9 @@
+**Title:** This Analysis Shows How Viral Fake Election News Stories Outperformed Real News On Facebook
+
+**Publication Date:** November 16, 2016
+
+**Authors:** Craig Silverman
+
 **Links:** [Buzzfeed story](https://www.buzzfeed.com/craigsilverman/viral-fake-election-news-outperformed-real-news-on-facebook)
 
 * the top-performing fake election news stories outperformed major news media outlets, with 8,711,000 shares/reactions/comments vs 7,367,000 about content from 19 major news websites.
