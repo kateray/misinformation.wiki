@@ -16,6 +16,7 @@ Welcome to the Misinformation Wiki
 **Analyses of social media behavior**
 * [[Hyperpartisan Facebook Pages Are Publishing False And Misleading Information At An Alarming Rate|Hyperpartisan Facebook Pages]] - Oct 2016 Buzzfeed analysis of 6 hyperpartisan Facebook pages, finding that they were sharing a large amount of false or mostly false news
 * [[This Analysis Shows How Viral Fake Election News Stories Outperformed Real News On Facebook|Fake Election News Stories Outperformed Real News On Facebook]] - Nov 2016 Buzzfeed analysis finding that in the 3 months leading up to the election, engagement with fake content skyrocketed past engagement with real content
+* [[Echo Chambers: Emotional Contagion and Group Polarization on Facebook| Echo Chambers Facebook]] - Italian study purporting to show how echo chambers form on Facebook (that I felt didn't do a great job of it)
 
 **Other Countries**
 * [[The Russian "Firehose of Falsehood" Propaganda Model|Russian Firehose]] - 2016 RAND paper about the tactics used by the current Russian government to spread misinformation. They are high volume and multi-channel, rapid, continuous, and repetitive, and this works despite having no commitment to objective reality or consistency.
