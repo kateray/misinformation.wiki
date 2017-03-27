@@ -8,7 +8,6 @@ Welcome to the Misinformation Wiki
 
 **Psychology**
 * [[Misinformation and Its Correction|Misinformation and Its Correction]] - 2012 psychology research summary, pulling together research on how we come to believe false information, and making recommendations about effective ways to convert individuals to true information
-* [[Why Do Humans Reason? Arguments for an Argumentative Theory|Why Do Humans Reason? Arguments for an Argumentative Theory]] - (controversial) 2010 paper hypothesizing that the function of rationality in humans is to win arguments rather than discover truth
 
 **Media Literacy**
 * [[Stanford History Report|Stanford History Report]] - 2015/2016 study of middle, high school, & undergrad's civic online reasoning, in which all students fell far below the researchers' expected baseline.
