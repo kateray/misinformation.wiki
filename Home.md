@@ -24,8 +24,6 @@ Welcome to the Misinformation Wiki
 **Other**
 * [[‘Predatory’ open access: a longitudinal study of article volumes and market characteristics|Predatory open access]] - 2015 Finnish study on predatory journals, finding that they rapidly increased their publication volume, but also that this problem is highly contained to a few countries where the journals originate
 
-### Articles
-
 ### Reference Materials
 * [[ALA Framework for Information Literacy|ALA Framework]] - American Library Association's framework for teaching information literacy. Main concepts are that authority is contextual, information is created for conveying a message, knowledge is an ongoing conversation between information creators and users.
 
