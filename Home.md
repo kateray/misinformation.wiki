@@ -24,3 +24,4 @@ Welcome to the Misinformation Wiki
 * [[Media Cloud|Media Cloud]] - open source platform for studying media ecosystems, by MIT Media Lab
 * [[Design Solutions for Fake News|Design Solutions for Fake News]] - google doc started by Eli Parisier that attempts to collate links, events, ideas, discussion around fake news. Somewhat inactive since Nov/Dec.
 * [[Newsela|Newsela]] - edtech startup that uses news stories to teach reading comprehension to children
+* [[Bellingcat|Bellingcat]] - project by Eliot Higgins that uses open source and social media investigation to look into claims, and creates guides and case studies about how to conduct such investigation
