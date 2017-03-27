@@ -5,6 +5,7 @@ Welcome to the Misinformation Wiki
 * [[Polls about false beliefs|Polls]]
 
 ### Studies & Papers
+* [['Who Shared It?': How Americans Decide What News to Trust on Social Media|Who Shared It?]] - Media Insight Project report showing that readers assess trust based on sharer more than news creator
 * [[Stanford History Report|Stanford History Report]] - 2015/2016 study of middle, high school, & undergrad's civic online reasoning, in which all students fell far below the researchers' expected baseline.
 * [[The Russian "Firehose of Falsehood" Propaganda Model|Russian Firehose]] - 2016 RAND paper about the tactics used by the current Russian government to spread misinformation. They are high volume and multi-channel, rapid, continuous, and repetitive, and this works despite having no commitment to objective reality or consistency.
 * [[Misinformation and Its Correction|Misinformation and Its Correction]] - 2012 psychology research summary, pulling together research on how we come to believe false information, and making recommendations about effective ways to convert individuals to true information
