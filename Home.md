@@ -19,4 +19,5 @@ Welcome to the Misinformation Wiki
 * [[OpenSources|OpenSources]] - project by communications professor Melissa Zimdars to list and categorize "fake news" sites.
 * [[TwitterTrails|TwitterTrails]] - tool for algorithmically measuring the trustworthiness of stories shared on Twitter
 * [[Hoaxy|Hoaxy]] - tool to visualize how fake news is spread on Twitter
+* [[Media Cloud|Media Cloud]] - open source platform for studying media ecosystems, by MIT Media Lab
 * [[Design Solutions for Fake News|Design Solutions for Fake News]] - google doc started by Eli Parisier that attempts to collate links, events, ideas, discussion around fake news. Somewhat inactive since Nov/Dec.
