@@ -12,7 +12,7 @@ Welcome to the Misinformation Wiki
 * [[How the Chinese Government Fabricates Social Media Posts for Strategic Distraction, not Engaged Argument]] - 2017 paper looking at the Chinese '50c party' that astroturfs the Internet with fake social media
 * [[Hyperpartisan Facebook Pages Are Publishing False And Misleading Information At An Alarming Rate|Hyperpartisan Facebook Pages]] - Oct 2016 Buzzfeed analysis of 6 hyperpartisan Facebook pages, finding that they were sharing a large amount of false or mostly false news
 * [[This Analysis Shows How Viral Fake Election News Stories Outperformed Real News On Facebook|Fake Election News Stories Outperformed Real News On Facebook]] - Nov 2016 Buzzfeed analysis finding that in the 3 months leading up to the election, engagement with fake content skyrocketed past engagement with real content
-** [[‘Predatory’ open access: a longitudinal study of article volumes and market characteristics|Predatory open access]] - 2015 Finnish study on predatory journals, finding that they rapidly increased their publication volume, but also that this problem is highly contained to a few countries where the journals originate
+* [[‘Predatory’ open access: a longitudinal study of article volumes and market characteristics|Predatory open access]] - 2015 Finnish study on predatory journals, finding that they rapidly increased their publication volume, but also that this problem is highly contained to a few countries where the journals originate
 
 ### Articles
 
