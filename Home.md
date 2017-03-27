@@ -10,6 +10,8 @@ Welcome to the Misinformation Wiki
 * [[The Russian "Firehose of Falsehood" Propaganda Model|Russian Firehose]] - 2016 RAND paper about the tactics used by the current Russian government to spread misinformation. They are high volume and multi-channel, rapid, continuous, and repetitive, and this works despite having no commitment to objective reality or consistency.
 * [[Misinformation and Its Correction|Misinformation and Its Correction]] - 2012 psychology research summary, pulling together research on how we come to believe false information, and making recommendations about effective ways to convert individuals to true information
 * [[How the Chinese Government Fabricates Social Media Posts for Strategic Distraction, not Engaged Argument]] - 2017 paper 
+* [[Hyperpartisan Facebook Pages Are Publishing False And Misleading Information At An Alarming Rate|Hyperpartisan Facebook Pages]] - Oct 2016 Buzzfeed analysis of 6 hyperpartisan Facebook pages, finding that they were sharing a large amount of false or mostly false news
+* [[This Analysis Shows How Viral Fake Election News Stories Outperformed Real News On Facebook|Fake Election News Stories Outperformed Real News On Facebook]] - Nov 2016 Buzzfeed analysis finding that in the 3 months leading up to the election, engagement with fake content skyrocketed past engagement with real content
 
 ### Articles
 
