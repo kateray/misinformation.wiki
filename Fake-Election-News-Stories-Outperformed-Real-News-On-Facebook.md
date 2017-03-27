@@ -1,8 +1,8 @@
-**Title:** This Analysis Shows How Viral Fake Election News Stories Outperformed Real News On Facebook
+**Title:** Hyperpartisan Facebook Pages Are Publishing False And Misleading Information At An Alarming Rate
 
-**Publication Date:** November 16, 2016
+**Publication Date:** October 20, 2016
 
-**Authors:** Craig Silverman
+**Authors:** Craig Silverman, Lauren Strapagiel, Hamza Shaban, Ellie Hall, Jeremy Singer-Vine
 
 **Links:** [Buzzfeed story](https://www.buzzfeed.com/craigsilverman/viral-fake-election-news-outperformed-real-news-on-facebook)
 
