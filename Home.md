@@ -8,6 +8,7 @@ Welcome to the Misinformation Wiki
 * [[Stanford History Report|Stanford History Report]] - 2015/2016 study of middle, high school, & undergrad's civic online reasoning, in which all students fell far below the researchers' expected baseline.
 * [[The Russian "Firehose of Falsehood" Propaganda Model|Russian Firehose]] - 2016 RAND paper about the tactics used by the current Russian government to spread misinformation. They are high volume and multi-channel, rapid, continuous, and repetitive, and this works despite having no commitment to objective reality or consistency.
 * [[Misinformation and Its Correction|Misinformation and Its Correction]] - 2012 psychology research summary, pulling together research on how we come to believe false information, and making recommendations about effective ways to convert individuals to true information
+* [[How the Chinese Government Fabricates Social Media Posts for Strategic Distraction, not Engaged Argument]] - 2017 paper 
 
 ### Articles
 
@@ -17,4 +18,5 @@ Welcome to the Misinformation Wiki
 ### Projects & Tools
 * [[OpenSources|OpenSources]] - project by communications professor Melissa Zimdars to list and categorize "fake news" sites.
 * [[TwitterTrails|TwitterTrails]] - tool for algorithmically measuring the trustworthiness of stories shared on Twitter
+* [[Hoaxy|Hoaxy]] - tool to visualize how fake news is spread on Twitter
 * [[Design Solutions for Fake News|Design Solutions for Fake News]] - google doc started by Eli Parisier that attempts to collate links, events, ideas, discussion around fake news. Somewhat inactive since Nov/Dec.
