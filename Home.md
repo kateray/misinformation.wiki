@@ -29,7 +29,8 @@ Welcome to the Misinformation Wiki
 * [[ALA Framework for Information Literacy|ALA Framework]] - American Library Association's framework for teaching information literacy. Main concepts are that authority is contextual, information is created for conveying a message, knowledge is an ongoing conversation between information creators and users.
 
 ## Articles
-* [Defense Against the Dark Arts: Networked Propaganda and Counter-Propaganda](http://jonathanstray.com/networked-propaganda-and-counter-propaganda) - Great post by Jonathan Stray that covers the Russia/China papers + Milo & offers a few recommendations
+* [Defense Against the Dark Arts: Networked Propaganda and Counter-Propaganda](http://jonathanstray.com/networked-propaganda-and-counter-propaganda) - post by Jonathan Stray that covers the Russia/China papers + Milo & offers a few recommendations
+* [Google and Facebook Can’t Just Make Fake News Disappear](https://backchannel.com/google-and-facebook-cant-just-make-fake-news-disappear-48f4b4e5fbe8) - post by danah boyd arguing that most of the proposed fake news solutions are band-aids over deeper-rooted cultural issues, and that we should focus solutions on ways to bridge social divide
 
 ## Projects & Tools
 * **This is Fake** ([Install Plugin](https://chrome.google.com/webstore/detail/this-is-fake/peeibjiaceaafioopngfaneonhcdbmhb) / [Slate article](http://www.slate.com/articles/technology/technology/2016/12/introducing_this_is_fake_slate_s_tool_for_stopping_fake_news_on_facebook.html) ) - Chrome plugin made by Slate to identify fake news links on Facebook. Tags fake news and serial fabricators based on a database maintained through crowdsourcing + Slate curators
