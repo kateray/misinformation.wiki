@@ -28,6 +28,9 @@ Welcome to the Misinformation Wiki
 ### Reference Materials
 * [[ALA Framework for Information Literacy|ALA Framework]] - American Library Association's framework for teaching information literacy. Main concepts are that authority is contextual, information is created for conveying a message, knowledge is an ongoing conversation between information creators and users.
 
+### Articles
+* [Defense Against the Dark Arts: Networked Propaganda and Counter-Propaganda](http://jonathanstray.com/networked-propaganda-and-counter-propaganda) - Great post by Jonathan Stray that covers the Russia/China papers + Milo & offers a few recommendations
+
 ### Projects & Tools
 * **This is Fake** ([Install Plugin](https://chrome.google.com/webstore/detail/this-is-fake/peeibjiaceaafioopngfaneonhcdbmhb) / [Slate article](http://www.slate.com/articles/technology/technology/2016/12/introducing_this_is_fake_slate_s_tool_for_stopping_fake_news_on_facebook.html) ) - Chrome plugin made by Slate to identify fake news links on Facebook. Tags fake news and serial fabricators based on a database maintained through crowdsourcing + Slate curators
 * **OpenSources** ([Site](http://www.opensources.co/) / [[my wiki page|OpenSources]] ) - project by communications professor Melissa Zimdars to list and categorize "fake news" sites.
