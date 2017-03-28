@@ -1,10 +1,10 @@
 Welcome to the Misinformation Wiki
 
-### Utilities
+## Utilities
 * [[Glossary|Glossary]]
 * [[Polls about false beliefs|Polls]]
 
-### Studies & Papers
+## Studies & Papers
 
 **Psychology**
 * [[Misinformation and Its Correction|Misinformation and Its Correction]] - 2012 psychology research summary, pulling together research on how we come to believe false information, and making recommendations about effective ways to convert individuals to true information
@@ -25,13 +25,13 @@ Welcome to the Misinformation Wiki
 **Other**
 * [[‘Predatory’ open access: a longitudinal study of article volumes and market characteristics|Predatory open access]] - 2015 Finnish study on predatory journals, finding that they rapidly increased their publication volume, but also that this problem is highly contained to a few countries where the journals originate
 
-### Reference Materials
+## Reference Materials
 * [[ALA Framework for Information Literacy|ALA Framework]] - American Library Association's framework for teaching information literacy. Main concepts are that authority is contextual, information is created for conveying a message, knowledge is an ongoing conversation between information creators and users.
 
-### Articles
+## Articles
 * [Defense Against the Dark Arts: Networked Propaganda and Counter-Propaganda](http://jonathanstray.com/networked-propaganda-and-counter-propaganda) - Great post by Jonathan Stray that covers the Russia/China papers + Milo & offers a few recommendations
 
-### Projects & Tools
+## Projects & Tools
 * **This is Fake** ([Install Plugin](https://chrome.google.com/webstore/detail/this-is-fake/peeibjiaceaafioopngfaneonhcdbmhb) / [Slate article](http://www.slate.com/articles/technology/technology/2016/12/introducing_this_is_fake_slate_s_tool_for_stopping_fake_news_on_facebook.html) ) - Chrome plugin made by Slate to identify fake news links on Facebook. Tags fake news and serial fabricators based on a database maintained through crowdsourcing + Slate curators
 * **OpenSources** ([Site](http://www.opensources.co/) / [[my wiki page|OpenSources]] ) - project by communications professor Melissa Zimdars to list and categorize "fake news" sites.
 * **TwitterTrails** ([Site](http://twittertrails.com/)) - Tool for algorithmically measuring the trustworthiness of stories shared on Twitter, by looking at how widely story spread & how skeptical users are about validity. Research project at Wellesley, funding from NSF. Created in 2014, not hugely active lately.
