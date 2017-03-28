@@ -29,7 +29,7 @@ Welcome to the Misinformation Wiki
 * [[ALA Framework for Information Literacy|ALA Framework]] - American Library Association's framework for teaching information literacy. Main concepts are that authority is contextual, information is created for conveying a message, knowledge is an ongoing conversation between information creators and users.
 
 ### Projects & Tools
-* **This is Fake** ([Install Plugin](https://chrome.google.com/webstore/detail/this-is-fake/peeibjiaceaafioopngfaneonhcdbmhb) / [Slate article](http://www.slate.com/articles/technology/technology/2016/12/introducing_this_is_fake_slate_s_tool_for_stopping_fake_news_on_facebook.html) - Chrome plugin made by Slate to identify fake news links on Facebook. Tags fake news and serial fabricators based on a database maintained through crowdsourcing + Slate curators
+* **This is Fake** ([Install Plugin](https://chrome.google.com/webstore/detail/this-is-fake/peeibjiaceaafioopngfaneonhcdbmhb) / [Slate article](http://www.slate.com/articles/technology/technology/2016/12/introducing_this_is_fake_slate_s_tool_for_stopping_fake_news_on_facebook.html) ) - Chrome plugin made by Slate to identify fake news links on Facebook. Tags fake news and serial fabricators based on a database maintained through crowdsourcing + Slate curators
 * [[OpenSources|OpenSources]] - project by communications professor Melissa Zimdars to list and categorize "fake news" sites.
 * [[TwitterTrails|TwitterTrails]] - tool for algorithmically measuring the trustworthiness of stories shared on Twitter
 * [[Hoaxy|Hoaxy]] - tool to visualize how fake news is spread on Twitter
