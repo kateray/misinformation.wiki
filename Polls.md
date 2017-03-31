@@ -19,7 +19,7 @@ _December 9, 2016_
 * Hillary Clinton is connected to a child sex ring run out of a pizzeria / Trump voters: 14%
 * Unemployment increased during the Obama administration / Trump voters: 67% yes, 20% decreased
 
-### Buzzfeed/IPSOS Poll about fake news ([source]() / [buzzfeed story](https://www.buzzfeed.com/craigsilverman/fake-news-survey?utm_term=.vn6JjLyQEy#.ejAZeE2Lm2)
+### Buzzfeed/IPSOS Poll about fake news ([source](http://ipsos-na.com/news-polls/pressrelease.aspx?id=7497) / [buzzfeed story](https://www.buzzfeed.com/craigsilverman/fake-news-survey?utm_term=.vn6JjLyQEy#.ejAZeE2Lm2))
 _December 6, 2016_
 * Top fake news headlines people had seen: FBI Agent Found Dead (22%), Protester Paid (19%), Pope Endorsed Trump (19%), Trump sent plane to Marines (14%), Comey put Trump sign on lawn (10%)
 * Top fake news headlines that ppl who saw thought were very/somewhat accurate: Trump sent plane (84%), Comey put sign (81%), Protester Paid (79%), FBI Agent (72%), Pope Endorsed (64%)
