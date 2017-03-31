@@ -3,6 +3,7 @@ Welcome to the Misinformation Wiki
 ## Utilities
 * [[Glossary|Glossary]]
 * [[Polls about false beliefs|Polls]]
+* [[Social Media Watchdog - Keeping track of what they're doing|Watchdog]]
 
 ## Studies & Papers
 
