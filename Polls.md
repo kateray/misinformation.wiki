@@ -19,6 +19,13 @@ _December 9, 2016_
 * Hillary Clinton is connected to a child sex ring run out of a pizzeria / Trump voters: 14%
 * Unemployment increased during the Obama administration / Trump voters: 67% yes, 20% decreased
 
+### Buzzfeed/IPSOS Poll about fake news ([source]() / [buzzfeed story](https://www.buzzfeed.com/craigsilverman/fake-news-survey?utm_term=.vn6JjLyQEy#.ejAZeE2Lm2)
+_December 6, 2016_
+* Top fake news headlines people had seen: FBI Agent Found Dead (22%), Protester Paid (19%), Pope Endorsed Trump (19%), Trump sent plane to Marines (14%), Comey put Trump sign on lawn (10%)
+* Top fake news headlines that ppl who saw thought were very/somewhat accurate: Trump sent plane (84%), Comey put sign (81%), Protester Paid (79%), FBI Agent (72%), Pope Endorsed (64%)
+* Clinton voters judged 58% of familiar fake news headlines as accurate, versus 86% for Trump voters
+* People who rely on FB as a major source of news deemed fake headlines to be accurate 83% of time, vs 76% from people who consider FB minor source.
+
 ### CNN/ORC Poll on Obama approval ([source](http://i2.cdn.turner.com/cnn/2015/images/09/12/iranpoll.pdf) / [article](https://www.washingtonpost.com/news/acts-of-faith/wp/2015/09/14/a-startling-number-of-americans-still-believe-president-obama-is-a-muslim))
 _September 13, 2015_
 * Obama is a Muslim / All: 29%, Republicans: 43%
