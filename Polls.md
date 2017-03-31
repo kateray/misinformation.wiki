@@ -1,3 +1,8 @@
+### Buzzfeed/IPSOS Poll about people's trust in media ([source](https://www.documentcloud.org/documents/3479660-Ipsos-BuzzFeed-News-Trust-Toplines-2017-02-24.html) / [buzzfeed story](https://www.buzzfeed.com/craigsilverman/trump-and-media-trust?utm_term=.ti6e6pmAkm#.epx3lDNxkN))
+_February 23-24, 2017_ (and comparison to previous poll _January 13, 2017_)
+* 60% of people trust the news they get from TV most or all of the time. The number hasn't changed significantly since the poll in mid-January
+* only 19% feel that way about Facebook
+
 ### Economist/YouGov Poll about conspiracy theories (online polling site) ([source](https://d25d2506sfb94s.cloudfront.net/cumulus_uploads/document/ljv2ohxmzj/econTabReport.pdf) / [synopsis](https://today.yougov.com/news/2016/12/27/belief-conspiracies-largely-depends-political-iden/))
 _December 17-20, 2016_
 * Clinton's leaked emails contained code words for pedophilia / Trump voters: 11% sure, 35% probably
