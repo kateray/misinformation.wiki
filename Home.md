@@ -15,6 +15,7 @@ Welcome to the Misinformation Wiki
 * [['Who Shared It?': How Americans Decide What News to Trust on Social Media|Who Shared It?]] - Media Insight Project report showing that readers assess trust based on sharer more than news creator
 
 **Analyses of social media behavior**
+* [[Breitbart-led right-wing media ecosystem altered broader media agenda|Breitbart-led right-wing media]] - March 2017 CJR analysis of links shared before election, showing that Breitbart formed core of a right-wing insulated media system
 * [[Hyperpartisan Facebook Pages Are Publishing False And Misleading Information At An Alarming Rate|Hyperpartisan Facebook Pages]] - Oct 2016 Buzzfeed analysis of 6 hyperpartisan Facebook pages, finding that they were sharing a large amount of false or mostly false news
 * [[This Analysis Shows How Viral Fake Election News Stories Outperformed Real News On Facebook|Fake Election News Stories Outperformed Real News On Facebook]] - Nov 2016 Buzzfeed analysis finding that in the 3 months leading up to the election, engagement with fake content skyrocketed past engagement with real content
 * [[Echo Chambers: Emotional Contagion and Group Polarization on Facebook| Echo Chambers Facebook]] - Italian study purporting to show how echo chambers form on Facebook (that I felt didn't do a great job of it)
